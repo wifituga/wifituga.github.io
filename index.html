@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#050505" />
     <meta
       name="description"
-      content="Sitio de Manuel Zambrano, wifituga. Herramientas para investigar y documentar datos, entre ellas Watuy."
+      content="Sitio de Manuel Zambrano, wifituga. Herramientas para investigar y documentar datos, entre ellas Watuy y Tachuy."
     />
     <meta name="author" content="Manuel Zambrano — wifituga" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -80,6 +80,22 @@
             "url": "https://wifituga.github.io/watuy-downloads/",
             "downloadUrl": "https://github.com/wifituga/watuy-downloads/releases/latest",
             "description": "Analizador forense de bases SQLite extraídas de dispositivos móviles.",
+            "author": { "@id": "https://wifituga.github.io/#creator" },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Tachuy",
+            "softwareVersion": "0.1.0",
+            "applicationCategory": "SecurityApplication",
+            "operatingSystem": "Windows 10, Windows 11",
+            "url": "https://wifituga.github.io/tachuy-downloads/",
+            "downloadUrl": "https://github.com/wifituga/tachuy-downloads/releases/latest",
+            "description": "Analizador forense de la Papelera de Reciclaje de Windows ($I, $R, INFO2).",
             "author": { "@id": "https://wifituga.github.io/#creator" },
             "offers": {
               "@type": "Offer",
@@ -191,8 +207,41 @@
           </div>
         </article>
 
+        <article class="product-card product-live">
+          <div class="product-number">TOOL / 002</div>
+          <div class="product-main">
+            <div class="product-status">
+              <span></span> ESTABLE · WINDOWS X64
+            </div>
+            <h3>TACHUY</h3>
+            <p>
+              Analizador forense de la Papelera de Reciclaje de Windows
+              ($I, $R, INFO2). Correlaciona metadato y contenido, y nunca
+              inventa una fecha o ruta original que no pueda confirmar.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologías y alcance de Tachuy">
+              <li>$I / $R</li>
+              <li>RECYCLE BIN</li>
+              <li>WINDOWS</li>
+            </ul>
+          </div>
+          <div class="product-actions">
+            <span class="version">v0.1.0</span>
+            <a
+              class="button button-primary"
+              href="https://wifituga.github.io/tachuy-downloads/"
+              >CONOCER TACHUY ↗</a
+            >
+            <a
+              class="text-link"
+              href="https://github.com/wifituga/tachuy-downloads/releases/latest"
+              >DESCARGA DIRECTA →</a
+            >
+          </div>
+        </article>
+
         <article class="product-card product-next">
-          <div class="product-number">TOOL / 002+</div>
+          <div class="product-number">TOOL / 003+</div>
           <div class="product-main">
             <p class="eyebrow">SIGUIENTE PROYECTO</p>
             <h3>EN PREPARACIÓN<span class="cursor">_</span></h3>
@@ -265,7 +314,8 @@
       <p>© 2026 Manuel Zambrano · by wifituga</p>
       <div>
         <a href="https://github.com/wifituga">GITHUB ↗</a
-        ><a href="https://wifituga.github.io/watuy-downloads/">WATUY ↗</a>
+        ><a href="https://wifituga.github.io/watuy-downloads/">WATUY ↗</a
+        ><a href="https://wifituga.github.io/tachuy-downloads/">TACHUY ↗</a>
       </div>
     </footer>
   </body>

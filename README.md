@@ -11,6 +11,14 @@ Aplicación de escritorio para análisis forense de bases SQLite extraídas de d
 - [Conocer Watuy](https://wifituga.github.io/watuy-downloads/)
 - [Descargar la versión estable](https://github.com/wifituga/watuy-downloads/releases/latest)
 
+### Tachuy
+
+Analizador forense de la Papelera de Reciclaje de Windows ($I, $R, INFO2). Correlaciona
+metadato y contenido recuperado y nunca inventa una fecha o ruta original que no pueda confirmar.
+
+- [Conocer Tachuy](https://wifituga.github.io/tachuy-downloads/)
+- [Descargar la versión estable](https://github.com/wifituga/tachuy-downloads/releases/latest)
+
 ## Enlaces
 
 - [Portal](https://wifituga.github.io/)
