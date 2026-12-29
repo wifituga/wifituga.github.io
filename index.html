@@ -3,53 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#050505" />
+    <title>wifituga: herramientas para escarbar en los datos</title>
     <meta
       name="description"
       content="Sitio de Manuel Zambrano, wifituga. Herramientas para investigar y documentar datos, entre ellas Watuy y Tachuy."
     />
-    <meta name="author" content="Manuel Zambrano — wifituga" />
+    <meta name="author" content="Manuel Zambrano, wifituga" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#8fd3ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#151a3d" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://wifituga.github.io/" />
-    <link rel="icon" href="assets/turtle.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/icono.svg" type="image/svg+xml" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="wifituga" />
-    <meta
-      property="og:title"
-      content="wifituga — herramientas para mirar más cerca"
-    />
+    <meta property="og:locale" content="es" />
+    <meta property="og:title" content="Herramientas para escarbar en los datos" />
     <meta
       property="og:description"
       content="Herramientas y proyectos de Manuel Zambrano, wifituga."
     />
     <meta property="og:url" content="https://wifituga.github.io/" />
-    <meta
-      property="og:image"
-      content="https://wifituga.github.io/assets/og.png"
-    />
-    <meta property="og:image:width" content="1536" />
-    <meta property="og:image:height" content="1024" />
+    <meta property="og:image" content="https://wifituga.github.io/assets/portada.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="wifituga — herramientas para mirar más cerca"
+      content="Una tortuga en pixel art, con ondas Wi-Fi en el caparazón, sobre un corte de tierra."
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="wifituga — herramientas para mirar más cerca"
-    />
-    <meta
-      name="twitter:description"
-      content="Herramientas y proyectos de Manuel Zambrano, wifituga."
-    />
-    <meta
-      name="twitter:image"
-      content="https://wifituga.github.io/assets/og.png"
-    />
 
-    <title>wifituga — herramientas y proyectos</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="preload"
+      href="assets/fonts/jersey-10.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <script src="escena.js?v=2" defer></script>
+    <script src="app.js?v=2" defer></script>
 
     <script type="application/ld+json">
       {
@@ -74,249 +68,184 @@
           {
             "@type": "SoftwareApplication",
             "name": "Watuy",
-            "softwareVersion": "1.10.2",
             "applicationCategory": "SecurityApplication",
             "operatingSystem": "Windows 10, Windows 11",
             "url": "https://wifituga.github.io/watuy-downloads/",
             "downloadUrl": "https://github.com/wifituga/watuy-downloads/releases/latest",
-            "description": "Analizador forense de bases SQLite extraídas de dispositivos móviles.",
+            "description": "Analizador forense de mensajería: WhatsApp, Microsoft Teams e historial de llamadas.",
             "author": { "@id": "https://wifituga.github.io/#creator" },
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD"
-            }
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
           },
           {
             "@type": "SoftwareApplication",
             "name": "Tachuy",
-            "softwareVersion": "0.1.0",
             "applicationCategory": "SecurityApplication",
             "operatingSystem": "Windows 10, Windows 11",
             "url": "https://wifituga.github.io/tachuy-downloads/",
             "downloadUrl": "https://github.com/wifituga/tachuy-downloads/releases/latest",
-            "description": "Analizador forense de la Papelera de Reciclaje de Windows ($I, $R, INFO2).",
+            "description": "Analizador forense de la Papelera de reciclaje de Windows ($I, $R, INFO2).",
             "author": { "@id": "https://wifituga.github.io/#creator" },
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD"
-            }
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
           }
         ]
       }
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#herramientas">Saltar a herramientas</a>
+    <a class="salto" href="#herramientas">Saltar a las herramientas</a>
 
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="wifituga, inicio">
-        <img src="assets/turtle.svg" alt="" width="36" height="36" />
-        <span><b>WIFITUGA</b><small>LOS DINOSAURIOS EXISTEN :D</small></span>
+    <header class="cabecera">
+      <a class="marca" href="#inicio">
+        <img src="assets/turtle.svg" alt="" width="40" height="32" />
+        <span>wifituga</span>
       </a>
-      <nav aria-label="Navegación principal">
-        <a href="#herramientas">HERRAMIENTAS</a>
-        <a href="#origen">ORIGEN</a>
-        <a href="https://github.com/wifituga" rel="me noopener">GITHUB ↗</a>
+      <nav aria-label="Principal">
+        <a href="#herramientas">Herramientas</a>
+        <a href="#como-trabajo">Cómo trabajo</a>
+        <a href="#origen">El nombre</a>
+        <a href="https://github.com/wifituga" rel="me noopener">GitHub</a>
       </nav>
     </header>
 
     <main id="inicio">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <p class="kicker">
-            <span></span> TOOLS / DATA / DIGITAL FORENSICS
-          </p>
-          <h1 id="hero-title">
-            <span>HERRAMIENTAS</span><span>PARA TRABAJAR</span><em>CON DATOS.</em>
-          </h1>
-          <p class="hero-intro">
+      <section class="superficie" aria-labelledby="titulo">
+        <canvas id="escena" class="lienzo" aria-hidden="true"></canvas>
+        <div class="superficie-texto">
+          <h1 id="titulo">Herramientas para escarbar en los datos</h1>
+          <p>
             Soy Manuel; en internet soy <strong>wifituga</strong>. Aquí publico
-            herramientas que creo que pueden servir si andas creyéndote
-            Sherlock Holmes en internet.
+            herramientas que creo que pueden servir si andas creyéndote Sherlock
+            Holmes en internet.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#herramientas"
-              >VER PROYECTOS ↓</a
-            >
-            <a class="button button-quiet" href="https://github.com/wifituga"
-              >@WIFITUGA ↗</a
-            >
-          </div>
+          <a class="boton" href="#herramientas">Empezar a escarbar</a>
         </div>
-        <div class="hero-mark" aria-hidden="true">
-          <div class="mark-frame">
-            <span class="corner top-left"></span>
-            <span class="corner top-right"></span>
-            <span class="corner bottom-left"></span>
-            <span class="corner bottom-right"></span>
-            <img src="assets/turtle.svg" alt="" width="220" height="220" />
+        <button id="wifi" class="tortuga" type="button">
+          <span class="solo-lector">Saludar a Wifi, la tortuga</span>
+        </button>
+        <p id="saludo" class="globo" role="status"></p>
+      </section>
+
+      <section id="herramientas" aria-label="Herramientas">
+        <section class="estrato estrato-tierra" aria-labelledby="watuy">
+          <canvas class="lienzo" data-suelo="tierra" aria-hidden="true"></canvas>
+          <div class="hallazgo">
+            <div class="hallazgo-texto">
+              <h2 id="watuy">Watuy</h2>
+              <p class="entrada">
+                Abre los chats de WhatsApp y Microsoft Teams de una extracción
+                forense y muestra lo que registra la base.
+              </p>
+              <p>
+                Trabaja sobre copias verificadas, guarda la huella SHA-256 de cada
+                una y genera informes que se pueden repetir.
+              </p>
+              <div class="acciones">
+                <a class="boton" href="/watuy-downloads/"
+                  >Conocer Watuy</a
+                >
+                <a
+                  class="enlace"
+                  data-descarga="watuy"
+                  href="https://github.com/wifituga/watuy-downloads/releases/latest"
+                  >Descargar</a
+                >
+              </div>
+              <p class="ficha">
+                Versión <span data-version="watuy">1.17.0</span>, para Windows 10 y
+                11 de 64 bits
+              </p>
+            </div>
+            <canvas class="pieza" data-pieza="telefono" width="150" height="130" role="img" aria-label="Un teléfono enterrado con una conversación. Una lupa señala el hueco de un mensaje que falta."></canvas>
           </div>
-          <p>WIFI</p>
+        </section>
+
+        <section class="estrato estrato-arcilla" aria-labelledby="tachuy">
+          <canvas class="lienzo" data-suelo="arcilla" aria-hidden="true"></canvas>
+          <div class="hallazgo hallazgo-inverso">
+            <div class="hallazgo-texto">
+              <h2 id="tachuy">Tachuy</h2>
+              <p class="entrada">
+                Analiza la Papelera de reciclaje de Windows y une cada archivo
+                eliminado con el registro que dejó.
+              </p>
+              <p>
+                Lee <code>$I</code>, <code>$R</code> e <code>INFO2</code>. Si no
+                encuentra la fecha o la ruta original, lo dice; nunca la inventa.
+              </p>
+              <div class="acciones">
+                <a class="boton" href="https://wifituga.github.io/tachuy-downloads/"
+                  >Conocer Tachuy</a
+                >
+                <a
+                  class="enlace"
+                  href="https://github.com/wifituga/tachuy-downloads/releases/latest"
+                  >Descargar</a
+                >
+              </div>
+              <p class="ficha">
+                Versión <span data-version="tachuy">0.1.0</span>, para Windows de 64
+                bits, sin instalación
+              </p>
+            </div>
+            <canvas class="pieza" data-pieza="papelera" width="150" height="130" role="img" aria-label="Una papelera enterrada. Dos hojas, $I y $R, están unidas por una línea de puntos."></canvas>
+          </div>
+        </section>
+
+        <section class="estrato estrato-huevo" aria-labelledby="siguiente">
+          <canvas class="lienzo" data-suelo="huevo" aria-hidden="true"></canvas>
+          <div class="hallazgo hallazgo-chico">
+            <canvas class="pieza" data-pieza="huevo" width="70" height="64" role="img" aria-label="Un huevo de dinosaurio con una grieta."></canvas>
+            <div class="hallazgo-texto">
+              <h2 id="siguiente">Algo se está incubando</h2>
+              <p>
+                Los próximos proyectos aparecerán aquí cuando estén listos para
+                usarse. Todavía sin fecha.
+              </p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="como-trabajo" class="estrato estrato-piedra" aria-labelledby="metodo">
+        <canvas class="lienzo" data-suelo="piedra" aria-hidden="true"></canvas>
+        <div class="metodo">
+          <h2 id="metodo">Cómo trabajo</h2>
+          <dl>
+            <div>
+              <dt>Entender el problema</dt>
+              <dd>Primero defino qué hace falta resolver y qué queda fuera.</dd>
+            </div>
+            <div>
+              <dt>Explicar el método</dt>
+              <dd>Documento las decisiones, los supuestos y los límites.</dd>
+            </div>
+            <div>
+              <dt>Probar antes de publicar</dt>
+              <dd>Cada versión pasa pruebas automáticas antes de publicarse.</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
-      <section
-        id="herramientas"
-        class="section tools-section"
-        aria-labelledby="tools-title"
-      >
-        <div class="section-heading">
-          <p class="section-index">[ 01 ]</p>
-          <div>
-            <p class="eyebrow">PROYECTOS PUBLICADOS</p>
-            <h2 id="tools-title">HERRAMIENTAS</h2>
-          </div>
-          <p class="section-note">
-            Aquí iré reuniendo las herramientas que publique.
+      <section id="origen" class="estrato estrato-fondo" aria-labelledby="nombre">
+        <canvas class="lienzo" data-suelo="fondo" aria-hidden="true"></canvas>
+        <div class="fondo">
+          <h2 id="nombre">Los dinosaurios existen :D</h2>
+          <p>
+            Y las tortugas también. La mía se llamaba Wifi. De ahí salió
+            <strong>wifituga</strong>, el nickname que uso desde entonces.
           </p>
         </div>
-
-        <article class="product-card product-live">
-          <div class="product-number">TOOL / 001</div>
-          <div class="product-main">
-            <div class="product-status">
-              <span></span> ESTABLE · WINDOWS X64
-            </div>
-            <h3>WATUY</h3>
-            <p>
-              Analizador forense de bases SQLite extraídas de dispositivos
-              móviles. Trabaja sobre copias verificadas, registra hashes y
-              genera reportes reproducibles.
-            </p>
-            <ul class="tag-list" aria-label="Tecnologías y alcance de Watuy">
-              <li>SQLITE</li>
-              <li>WHATSAPP</li>
-              <li>CALLHISTORY</li>
-            </ul>
-          </div>
-          <div class="product-actions">
-            <span class="version">v1.10.1</span>
-            <a
-              class="button button-primary"
-              href="https://wifituga.github.io/watuy-downloads/"
-              >CONOCER WATUY ↗</a
-            >
-            <a
-              class="text-link"
-              href="https://github.com/wifituga/watuy-downloads/releases/latest"
-              >DESCARGA DIRECTA →</a
-            >
-          </div>
-        </article>
-
-        <article class="product-card product-live">
-          <div class="product-number">TOOL / 002</div>
-          <div class="product-main">
-            <div class="product-status">
-              <span></span> ESTABLE · WINDOWS X64
-            </div>
-            <h3>TACHUY</h3>
-            <p>
-              Analizador forense de la Papelera de Reciclaje de Windows
-              ($I, $R, INFO2). Correlaciona metadato y contenido, y nunca
-              inventa una fecha o ruta original que no pueda confirmar.
-            </p>
-            <ul class="tag-list" aria-label="Tecnologías y alcance de Tachuy">
-              <li>$I / $R</li>
-              <li>RECYCLE BIN</li>
-              <li>WINDOWS</li>
-            </ul>
-          </div>
-          <div class="product-actions">
-            <span class="version">v0.1.0</span>
-            <a
-              class="button button-primary"
-              href="https://wifituga.github.io/tachuy-downloads/"
-              >CONOCER TACHUY ↗</a
-            >
-            <a
-              class="text-link"
-              href="https://github.com/wifituga/tachuy-downloads/releases/latest"
-              >DESCARGA DIRECTA →</a
-            >
-          </div>
-        </article>
-
-        <article class="product-card product-next">
-          <div class="product-number">TOOL / 003+</div>
-          <div class="product-main">
-            <p class="eyebrow">SIGUIENTE PROYECTO</p>
-            <h3>EN PREPARACIÓN<span class="cursor">_</span></h3>
-            <p>
-              Los próximos proyectos aparecerán aquí cuando estén listos para
-              usarse.
-            </p>
-          </div>
-          <div class="product-actions product-code" aria-hidden="true">
-            <span>STATUS</span>
-            <b>EXPLORING</b>
-            <span>QUEUE</span>
-            <b>NO RELEASE DATE</b>
-          </div>
-        </article>
-      </section>
-
-      <section
-        id="origen"
-        class="section origin-section"
-        aria-labelledby="origin-title"
-      >
-        <div class="origin-heading">
-          <p class="eyebrow">[ 02 ] / EL NOMBRE</p>
-          <h2 id="origin-title">DE DÓNDE VIENE WIFITUGA</h2>
-        </div>
-        <blockquote>
-          “Mi tortuga se llamaba Wifi. De ahí salió wifituga, el nickname que
-          uso desde entonces.”
-        </blockquote>
-      </section>
-
-      <section
-        id="como-trabajo"
-        class="section principles-section"
-        aria-labelledby="principles-title"
-      >
-        <div class="section-heading">
-          <p class="section-index">[ 03 ]</p>
-          <div>
-            <p class="eyebrow">EN CADA PROYECTO</p>
-            <h2 id="principles-title">CÓMO TRABAJO</h2>
-          </div>
-        </div>
-        <div class="principles-grid">
-          <article>
-            <span>01</span>
-            <h3>ENTENDER EL PROBLEMA</h3>
-            <p>Primero defino qué hace falta resolver y qué queda fuera.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>EXPLICAR EL MÉTODO</h3>
-            <p>Documento las decisiones, los supuestos y los límites.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>PROBAR ANTES DE PUBLICAR</h3>
-            <p>Cada versión pasa pruebas automáticas antes de publicarse.</p>
-          </article>
-        </div>
+        <canvas id="esqueleto" class="esqueleto" role="img" aria-label="El esqueleto fósil de un dinosaurio de cuello largo."></canvas>
+        <footer class="pie">
+          <p>© 2026 Manuel Zambrano, wifituga</p>
+          <nav aria-label="Enlaces del pie">
+            <a href="/watuy-downloads/">Watuy</a>
+            <a href="https://wifituga.github.io/tachuy-downloads/">Tachuy</a>
+            <a href="https://github.com/wifituga">GitHub</a>
+          </nav>
+        </footer>
       </section>
     </main>
-
-    <footer>
-      <a class="footer-brand" href="#inicio">
-        <img src="assets/turtle.svg" alt="" width="42" height="42" />
-        <span><b>WIFITUGA</b><small>LOS DINOSAURIOS EXISTEN :D</small></span>
-      </a>
-      <p>© 2026 Manuel Zambrano · by wifituga</p>
-      <div>
-        <a href="https://github.com/wifituga">GITHUB ↗</a
-        ><a href="https://wifituga.github.io/watuy-downloads/">WATUY ↗</a
-        ><a href="https://wifituga.github.io/tachuy-downloads/">TACHUY ↗</a>
-      </div>
-    </footer>
   </body>
 </html>
