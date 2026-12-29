@@ -24,7 +24,7 @@ metadato y contenido recuperado y nunca inventa una fecha o ruta original que no
 HTML, CSS y JavaScript sin dependencias ni compilación.
 
 - `escena.js` dibuja todo el pixel art: la superficie, el suelo de cada sección, los hallazgos y el esqueleto. De día o de noche según el tema del sistema.
-- `app.js` pone al día las versiones. La de Watuy sale de `watuy-downloads/watuy/latest.json`.
+- `app.js` pone al día las versiones. La de Watuy es la más nueva entre `latest.json` y `publicada.json`, en `watuy-downloads/watuy/`.
 - `assets/portada.png` es la imagen que se ve al compartir el enlace.
 
 Para añadir una herramienta, copia una sección `estrato` de `index.html` y dibuja su pieza en `PIEZAS`, dentro de `escena.js`.
